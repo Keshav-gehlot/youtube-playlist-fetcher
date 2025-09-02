@@ -1,0 +1,11 @@
+# Upload to GitHub Commands
+# Replace YOUR_USERNAME with your actual GitHub username
+
+# Add GitHub remote (replace YOUR_USERNAME)
+git remote add origin https://github.com/YOUR_USERNAME/youtube-playlist-fetcher.git
+
+# Set the main branch name
+git branch -M main
+
+# Push to GitHub
+git push -u origin main
